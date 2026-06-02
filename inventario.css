@@ -1,0 +1,412 @@
+/* Reset Geral */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+html {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background-color: #030303;
+    color: #ffffff;
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* ==========================================
+   BARRA LATERAL (SIDEBAR) - Consistente
+   ========================================== */
+.sidebar {
+    width: 80px;
+    background-color: #000000;
+    border-right: 1px solid rgba(197, 147, 36, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    position: fixed;
+    height: 100vh;
+    left: 0; top: 0;
+    z-index: 10;
+}
+
+.logo-container {
+    width: 45px;
+    margin-bottom: 40px;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    align-items: center;
+}
+
+.nav-item {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #a3a3a3;
+    text-decoration: none;
+    font-size: 1.3rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.nav-item.active {
+    color: #ffffff;
+    background-color: #936011;
+}
+
+/* ==========================================
+   CONTEÚDO PRINCIPAL
+   ========================================== */
+.main-content {
+    margin-left: 80px;
+    flex: 1;
+    padding: 40px 50px;
+    width: calc(100% - 80px);
+    max-width: none;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Cabeçalho */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.title-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.title-box p {
+    color: #7a7a7a;
+    font-size: 0.95rem;
+    margin-top: 5px;
+}
+
+.header-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-primary {
+    background-color: #936011;
+    color: #000000;
+    border: none;
+    font-weight: 700;
+    padding: 12px 24px;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background-color: #8c5a0b;
+    color: #000000;
+    border: none;
+    font-weight: 700;
+    padding: 12px 24px;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+    opacity: 0.9;
+}
+
+/* ==========================================
+   FILTROS
+   ========================================== */
+.filter-section {
+    background-color: #090909;
+    border: 1px solid rgba(255, 255, 255, 0.02);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.filter-title {
+    color: #525252;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.search-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.search-icon {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #616161;
+}
+
+.search-container input {
+    width: 100%;
+    background-color: #262626;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 14px 14px 50px;
+    color: #ffffff;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+.search-container input::placeholder {
+    color: #616161;
+}
+
+.filter-badges {
+    display: flex;
+    gap: 10px;
+}
+
+.badge-filter {
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    background-color: #333333;
+    color: #a3a3a3;
+}
+
+.badge-filter.active { background-color: #936011; color: #000000; }
+.badge-filter.btn-disponivel { background-color: rgba(0, 139, 50, 0.2); color: #4aff7b; }
+.badge-filter.btn-baixo { background-color: rgba(139, 100, 0, 0.2); color: #ffc84a; }
+.badge-filter.btn-critico { background-color: rgba(139, 0, 0, 0.2); color: #ff4a4a; }
+.badge-filter.btn-descontinuado { background-color: #444444; color: #b3b3b3; }
+
+/* ==========================================
+   TABELA DE INVENTÁRIO
+   ========================================== */
+.table-container {
+    background-color: #090909;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.inventory-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    table-layout: auto;
+}
+
+.inventory-table th {
+    color: #525252;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    vertical-align: middle;
+    text-align: left;
+}
+
+.inventory-table td {
+    padding: 16px 20px;
+    font-size: 0.85rem;
+    border-bottom: none;
+    vertical-align: middle;
+}
+
+.inventory-table tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.inventory-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.inventory-table th.text-center,
+.inventory-table td.text-center {
+    text-align: center;
+}
+
+/* Uniform row alignment */
+
+.status-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 28px;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.qty-cell {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+}
+
+.actions-cell {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    color: #a3a3a3;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: color 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+}
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.product-name {
+    font-weight: 600;
+    color: #e0e0e0;
+}
+
+.product-sub {
+    color: #525252;
+    font-size: 0.75rem;
+}
+
+.sku-cell {
+    color: #a3a3a3;
+}
+
+.qty-cell {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    font-weight: 600;
+}
+
+.min-qty {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 400;
+    color: #936011;
+    margin-top: 2px;
+}
+
+.alert-orange { color: #d99c41; }
+.alert-red { color: #d94141; }
+
+/* Tags de Status na Tabela */
+.status-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 28px;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.status-disponivel { background-color: rgba(0, 139, 50, 0.25); color: #4aff7b; }
+.status-baixo { background-color: rgba(139, 100, 0, 0.25); color: #ffc84a; }
+.status-critico { background-color: rgba(139, 0, 0, 0.25); color: #ff4a4a; }
+.status-descontinuado { background-color: rgba(255, 255, 255, 0.1); color: #b3b3b3; }
+
+/* Ações */
+.actions-cell {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    color: #a3a3a3;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: color 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+}
+
+.action-btn:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* ==========================================
+   RODAPÉ (RESUMO)
+   ========================================== */
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-top: auto;
+}
+
+.summary-card {
+    background-color: #090909;
+    border-radius: 8px;
+    padding: 15px 20px;
+}
+
+.summary-card h4 {
+    color: #525252;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.summary-card p {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.text-orange {
+    color: #d99c41;
+}
+
+/* Responsividade Básica */
+@media (max-width: 900px) {
+    .main-header { flex-direction: column; align-items: flex-start; gap: 15px; }
+    .inventory-table th:nth-child(4), .inventory-table td:nth-child(4) { display: none; } /* Oculta preço em telas pequenas */
+}

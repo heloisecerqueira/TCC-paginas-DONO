@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventário - Wagner Oliveira</title>
+    <link rel="stylesheet" href="inventario.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="logo-container">
+            <svg viewBox="0 0 100 100" class="logo-icon">
+                <rect x="25" y="10" width="50" height="80" rx="25" fill="none" stroke="#c59324" stroke-width="3"/>
+                <text x="50" y="58" font-family="sans-serif" font-size="28" font-weight="bold" fill="#c59324" text-anchor="middle">WO</text>
+            </svg>
+        </div>
+        <nav class="nav-menu">
+            <a href="#" class="nav-item"><i class="fa-solid fa-chart-line"></i></a>
+            <a href="#" class="nav-item active"><i class="fa-solid fa-box-archive"></i></a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-scissors"></i></a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-user-group"></i></a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-wallet"></i></a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        
+        <header class="main-header">
+            <div class="title-box">
+                <h2>Inventário</h2>
+                <p>Gerenciar estoque de mega hair</p>
+            </div>
+            <div class="header-actions">
+                <button class="btn-secondary">Sobre</button>
+                <button class="btn-primary">+ Novo Produto</button>
+            </div>
+        </header>
+
+        <section class="filter-section">
+            <h3 class="filter-title">FILTROS</h3>
+            <div class="search-container">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" placeholder="Buscar por nome ou SKU...">
+            </div>
+            <div class="filter-badges">
+                <span class="badge-filter active">Todos</span>
+                <span class="badge-filter btn-disponivel">Disponível</span>
+                <span class="badge-filter btn-baixo">Baixo</span>
+                <span class="badge-filter btn-critico">Crítico</span>
+                <span class="badge-filter btn-descontinuado">Descontinuado</span>
+            </div>
+        </section>
+
+        <section class="table-container">
+            <table class="inventory-table">
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>SKU</th>
+                        <th>Quantidade</th>
+                        <th>Preço Unitário</th>
+                        <th>Status</th>
+                        <th class="text-center">Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="product-info">
+                                <span class="product-name">Loiro Platinado 60cm</span>
+                                <span class="product-sub">Mega cabelo</span>
+                            </div>
+                        </td>
+                        <td class="sku-cell">LP-60</td>
+                        <td class="qty-cell">45g</td>
+                        <td>R$ 280,00</td>
+                        <td><span class="status-tag status-disponivel">Disponível</span></td>
+                        <td class="actions-cell">
+                            <button class="action-btn"><i class="fa-regular fa-pen-to-square"></i></button>
+                            <button class="action-btn"><i class="fa-regular fa-trash-can"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="product-info">
+                                <span class="product-name">Castanho Médio 50cm</span>
+                                <span class="product-sub">Mega cabelo</span>
+                            </div>
+                        </td>
+                        <td class="sku-cell">CM-50</td>
+                        <td class="qty-cell alert-orange">
+                            12g
+                            <span class="min-qty">Mínimo: 20g</span>
+                        </td>
+                        <td>R$ 240,00</td>
+                        <td><span class="status-tag status-baixo">Baixo</span></td>
+                        <td class="actions-cell">
+                            <button class="action-btn"><i class="fa-regular fa-pen-to-square"></i></button>
+                            <button class="action-btn"><i class="fa-regular fa-trash-can"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="product-info">
+                                <span class="product-name">Preto Natural 60cm</span>
+                                <span class="product-sub">Mega cabelo</span>
+                            </div>
+                        </td>
+                        <td class="sku-cell">PN-50</td>
+                        <td class="qty-cell alert-red">
+                            2g
+                            <span class="min-qty">Mínimo: 20g</span>
+                        </td>
+                        <td>R$ 260,00</td>
+                        <td><span class="status-tag status-critico">Crítico</span></td>
+                        <td class="actions-cell">
+                            <button class="action-btn"><i class="fa-regular fa-pen-to-square"></i></button>
+                            <button class="action-btn"><i class="fa-regular fa-trash-can"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="product-info">
+                                <span class="product-name">Ruivo Queimado 55cm</span>
+                                <span class="product-sub">Mega cabelo</span>
+                            </div>
+                        </td>
+                        <td class="sku-cell">RQ-55</td>
+                        <td class="qty-cell">78g</td>
+                        <td>R$ 270,00</td>
+                        <td><span class="status-tag status-disponivel">Disponível</span></td>
+                        <td class="actions-cell">
+                            <button class="action-btn"><i class="fa-regular fa-pen-to-square"></i></button>
+                            <button class="action-btn"><i class="fa-regular fa-trash-can"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="product-info">
+                                <span class="product-name">Loiro Mel 50</span>
+                                <span class="product-sub">Mega cabelo</span>
+                            </div>
+                        </td>
+                        <td class="sku-cell">LM-50</td>
+                        <td class="qty-cell alert-orange">
+                            0g
+                            <span class="min-qty">Mínimo: 20g</span>
+                        </td>
+                        <td>R$ 250,00</td>
+                        <td><span class="status-tag status-descontinuado">Descontinuado</span></td>
+                        <td class="actions-cell">
+                            <button class="action-btn"><i class="fa-regular fa-pen-to-square"></i></button>
+                            <button class="action-btn"><i class="fa-regular fa-trash-can"></i></button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <footer class="summary-grid">
+            <div class="summary-card">
+                <h4>TOTAL EM ESTOQUE</h4>
+                <p>137</p>
+            </div>
+            <div class="summary-card">
+                <h4>PRODUTOS</h4>
+                <p>5</p>
+            </div>
+            <div class="summary-card">
+                <h4>ESTOQUE BAIXO</h4>
+                <p class="text-orange">2</p>
+            </div>
+            <div class="summary-card">
+                <h4>VALOR TOTAL</h4>
+                <p>R$ 37,1 MIL</p>
+            </div>
+        </footer>
+
+    </main>
+
+</body>
+</html>
