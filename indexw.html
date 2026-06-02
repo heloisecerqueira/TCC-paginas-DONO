@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Wagner Oliveira Mega Hair</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <style>
+        /* RESET E BASE */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        html, body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body { 
+            background-color: #000;
+            /* ADICIONANDO A IMAGEM DE FUNDO */
+            background-image:url('imagemdefundologin.png'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff; 
+            font-family: 'Lato', sans-serif; 
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 25px;
+        }
+        .nav-menu a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 0.8rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+        .nav-menu a:hover { color: #bfa15f; }
+
+        /* ÁREA DE LOGIN */
+        .login-wrapper {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0;
+        }
+
+        .login-card {
+            background: rgba(10, 10, 10, 0.9); /* Escuro com transparência para elegância */
+            width: 100%;
+            max-width: 420px;
+            padding: 50px 40px;
+            border: 1.5px solid #bfa15f; /* Borda dourada como na imagem */
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 0 30px rgba(0,0,0,1);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo-circle {
+            width: 200px;
+            height: 200px;
+            display: block;
+            margin: 0 auto 25px;
+            object-fit: contain;
+        }
+
+        .brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: #bfa15f;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: 0;
+            font-weight: 700;
+        }
+
+        .brand-name-outside {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            color: #bfa15f;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+         .brand-tagline {
+            font-size: 0.65rem;
+            color: #bfa15f;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 40px;
+            opacity: 0.8;
+            margin-top: 5px;
+            font-weight: 400;
+        }
+
+        .welcome-message {
+            color: #bfa15f;
+            font-size: 1rem;
+            margin-top: 20px;
+            font-weight: 300;
+        }
+
+        /* FORMULÁRIO */
+        .form-group {
+            text-align: left;
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #bfa15f;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: 1.5px;
+        }
+
+        .form-group input {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid #333;
+            border-radius: 50px;
+            padding: 14px 20px;
+            color: #fff;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus {
+            border-color: #bfa15f;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .forgot-link {
+            display: block;
+            color: #a3a3a3;
+            text-decoration: none;
+            font-size: 0.8rem;
+            margin-bottom: 30px;
+            transition: 0.3s;
+        }
+
+        .forgot-link:hover { color: #bfa15f; }
+
+        /* BOTÃO */
+        .btn-login {
+            width: 100%;
+            background: #926615; /* Dourado mais fechado como na imagem */
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            padding: 16px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-login:hover {
+            background: #bfa15f;
+            transform: translateY(-2px);
+        }
+
+        .footer-text {
+            color: #444;
+            font-size: 0.75rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+                margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <main class="login-wrapper">
+        <div class="login-card">
+            <img src="LOGO.png" alt="Wagner Oliveira" class="logo-circle">
+            <h1 class="brand-name">Wagner Oliveira</h1>
+            <p class="brand-tagline">Especialista em Mega Hair</p>
+
+            <form>
+                <div class="form-group">
+                    <label>USUÁRIO</label>
+                    <input type="email" placeholder="user.sobre@gmail.com">
+                </div>
+
+                <div class="form-group">
+                    <label>SENHA</label>
+                    <input type="password" placeholder="********">
+                </div>
+
+                <a href="#" class="forgot-link">Esqueceu sua senha?</a>
+
+                <button type="submit" class="btn-login">Entrar no Atelier</button>
+
+                <p class="welcome-message">Bem-vindo, Wagner!</p>
+                <div class="footer-text">Segure Acess</div>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>
